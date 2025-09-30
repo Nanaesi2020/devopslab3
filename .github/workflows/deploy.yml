@@ -2,15 +2,11 @@ name: Build and Deploy
 
 on:
   workflow_dispatch: {}
-  # push:
-  #   branches: [main]
-  # pull_request:
 
 env:
   applicationfolder: spring-boot-hello-world-example
   AWS_REGION: us-east-1
-  S3BUCKET: lab3stack-webappdeploymentbucket-r8kqngemipxu
-
+  S3BUCKET: lab3-webappdeploymentbucket-3atwgw87fw6s
 
 jobs:
   build:
